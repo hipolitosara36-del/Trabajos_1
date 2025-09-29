@@ -1,0 +1,31 @@
+
+class FiguraGeometrica {
+    - nombre : str
+    + __init__(nombre: str)
+    + calcular_area() : float
+}
+
+class Circulo {
+    - radio : float
+    + __init__(nombre: str, radio: float)
+    + calcular_area() : float
+}
+
+class Rectangulo {
+    - base : float
+    - altura : float
+    + __init__(nombre: str, base: float, altura: float)
+    + calcular_area() : float
+}
+
+class Triangulo {
+    - base : float
+    - altura : float
+    + __init__(nombre: str, base: float, altura: float)
+    + calcular_area() : float
+}
+
+FiguraGeometrica <|-- Circulo
+FiguraGeometrica <|-- Rectangulo
+FiguraGeometrica <|-- Triangulo
+@enduml

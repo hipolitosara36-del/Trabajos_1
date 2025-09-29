@@ -1,0 +1,21 @@
+
+class Paleta {
+    - sabor : str
+    - precio : float
+    + __init__(sabor: str, precio: float)
+    + precio_final() : float
+}
+
+class PaletaAgua {
+    + __init__(sabor: str, precio: float)
+    + precio_final() : float
+}
+
+class PaletaCrema {
+    + __init__(sabor: str, precio: float)
+    + precio_final() : float
+}
+
+Paleta <|-- PaletaAgua
+Paleta <|-- PaletaCrema
+@enduml

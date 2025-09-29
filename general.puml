@@ -1,0 +1,43 @@
+
+
+class Carta {
+  - __simbolo : str
+  - __visible : bool
+  - __emparejada : bool
+  + voltear() : void
+  + mostrar() : str
+  + es_igual(otra_carta : Carta) : bool
+  + emparejar() : void
+  + esta_emparejada() : bool
+}
+
+class Jugador {
+  - __nombre : str
+  - __puntaje : int
+  + aumentar_puntaje() : void
+  + get_puntaje() : int
+  + get_nombre() : str
+}
+
+class Tablero {
+  - cartas : list
+  - filas : int
+  - columnas : int
+  + obtener_carta(fila : int, col : int) : Carta
+}
+
+class JuegoMemorama {
+  - jugador : Jugador
+  - tablero : Tablero
+  - intentos : int
+  - selecciones : list
+  - botones : list
+  + voltear_carta(fila : int, col : int) : void
+  + verificar_par() : void
+}
+
+JuegoMemorama --> Jugador
+JuegoMemorama --> Tablero
+JuegoMemorama --> Carta
+Tablero --> Carta
+@enduml

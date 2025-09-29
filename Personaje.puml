@@ -1,0 +1,23 @@
+
+class Personaje {
+    - nombre : str
+    - nivel : int
+    + __init__(nombre: str, nivel: int)
+    + atacar() : void
+}
+
+class Jugador {
+    - clase : str
+    + __init__(nombre: str, nivel: int, clase: str)
+    + atacar() : void
+}
+
+class Enemigo {
+    - tipo : str
+    + __init__(nombre: str, nivel: int, tipo: str)
+    + atacar() : void
+}
+
+Personaje <|-- Jugador
+Personaje <|-- Enemigo
+@enduml

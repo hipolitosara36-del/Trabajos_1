@@ -1,0 +1,60 @@
+@startuml
+
+' Clases abstractas
+abstract class Personaje {
+    - nombre: str
+    - nivel: int
+    + atacar(): void
+    + usarHabilidadEspecial(): void
+}
+
+abstract class Habilidad {
+    - nombre: str
+    - daño: int
+    + usar(objetivo): void
+}
+
+interface HabilidadMagica {
+    + lanzar_hechizo(objetivo): void
+}
+
+interface HabilidadFisica {
+    + realizar_ataque_fisico(objetivo): void
+}
+
+' Clases concretas
+class Jugador {
+    - clase: str
+    - habilidad_magica: HabilidadMagica
+    - habilidad_fisica: HabilidadFisica
+    + atacar(): void
+    + usarHabilidadEspecial(): void
+}
+
+class Enemigo {
+    - tipo: str
+    + atacar(): void
+    + gritar(): void
+}
+
+class BolaDeFuego {
+    + usar(objetivo): void
+    + lanzar_hechizo(objetivo): void
+}
+
+class GolpeFuerte {
+    + usar(objetivo): void
+    + realizar_ataque_fisico(objetivo): void
+}
+
+' Relaciones
+Personaje <|-- Jugador
+Personaje <|-- Enemigo
+
+Habilidad <|-- BolaDeFuego
+HabilidadMagica <|.. BolaDeFuego
+
+Habilidad <|-- GolpeFuerte
+HabilidadFisica <|.. GolpeFuerte
+
+@enduml

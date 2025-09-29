@@ -1,0 +1,17 @@
+
+class Juego {
+  + iniciar() : void
+  + finalizar() : void
+}
+
+class JuegoMemorama {
+  - tablero : Tablero
+  - jugador : Jugador
+  - intentos : int
+  - selecciones : list
+  + voltear_carta(fila:int, col:int) : void
+  + verificar_par() : void
+}
+
+Juego <|-- JuegoMemorama
+@enduml

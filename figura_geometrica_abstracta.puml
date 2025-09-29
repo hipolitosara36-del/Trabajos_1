@@ -1,0 +1,43 @@
+@startuml
+
+' Interfaces y clases abstractas
+abstract class FiguraGeometrica {
+    - nombre: str
+    + calcular_area(): float
+}
+
+interface Dibujable {
+    + dibujar(): void
+}
+
+' Clases concretas
+class Circulo {
+    - radio: float
+    + calcular_area(): float
+    + dibujar(): void
+}
+
+class Rectangulo {
+    - base: float
+    - altura: float
+    + calcular_area(): float
+    + dibujar(): void
+}
+
+class Triangulo {
+    - base: float
+    - altura: float
+    + calcular_area(): float
+    + dibujar(): void
+}
+
+' Relaciones
+FiguraGeometrica <|-- Circulo
+FiguraGeometrica <|-- Rectangulo
+FiguraGeometrica <|-- Triangulo
+
+Dibujable <|.. Circulo
+Dibujable <|.. Rectangulo
+Dibujable <|.. Triangulo
+
+@enduml
