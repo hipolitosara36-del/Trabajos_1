@@ -1,0 +1,13 @@
+
+
+class Carta {
+  - __simbolo : str
+  - __visible : bool
+  - __emparejada : bool
+  + voltear() : void
+  + mostrar() : str
+  + es_igual(otra_carta:Carta) : bool
+  + emparejar() : void
+  + esta_emparejada() : bool
+}
+@enduml

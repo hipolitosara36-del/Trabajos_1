@@ -1,0 +1,38 @@
+@startuml
+
+' Clase abstracta base
+abstract class Paleta {
+    - sabor: str
+    - precio: float
+    + mostrar_informacion(): void
+}
+
+' Interfaz
+interface ICongelable {
+    + congelar(): void
+}
+
+' Clases concretas
+class PaletaAgua {
+    - base_agua: bool
+    + mostrar_informacion(): void
+    + mostrar_base_agua(): void
+    + congelar(): void
+}
+
+class PaletaCrema {
+    - cremosa: bool
+    + mostrar_informacion(): void
+    + mostrar_base_cremosa(): void
+    + precio_final(): float
+    + congelar(): void
+}
+
+' Relaciones
+Paleta <|-- PaletaAgua
+Paleta <|-- PaletaCrema
+
+ICongelable <|.. PaletaAgua
+ICongelable <|.. PaletaCrema
+
+@enduml

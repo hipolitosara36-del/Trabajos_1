@@ -1,0 +1,22 @@
+
+class Carta {
+  - __simbolo : str
+  - __visible : bool
+  - __emparejada : bool
+  + voltear() : void
+  + mostrar() : str
+  + emparejar() : void
+  + esta_emparejada() : bool
+}
+
+class CartaNormal {
+  + mostrar() : str
+}
+
+class CartaEspecial {
+  + mostrar() : str
+}
+
+Carta <|-- CartaNormal
+Carta <|-- CartaEspecial
+@enduml
